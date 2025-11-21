@@ -53,33 +53,33 @@ const Skills = () => {
   };
 
   return (
-    <div className='flex flex-col item center justify-center p-6  bg-gray-100 dark:bg-gray-800'>
-      <h1 className='text-5xl font-bold text-center mt-10 bg-gradient-to-r from-cyan-300 to-pink-600 bg-clip-text text-transparent'>
+    <div className='flex flex-col item center justify-center p-1 md:p-6  bg-gray-100 dark:bg-gray-800'>
+      <h1 className='text-3xl font-bold text-center mt-10 bg-gradient-to-r from-cyan-300 to-pink-600 bg-clip-text text-transparent'>
         My Skills
       </h1>
-      <p className='text-center text-lg mt-4'>Here are some of the skills I have acquired:</p>
-      <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mt-8'>
+      <p className='text-center text-md mt-4'>Here are some of the skills I have acquired:</p>
+      <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 lg:mt-20 '>
         <div>
           {skill.map(item => (
-            <div key={item.id} className='border-b-0 border-gray-300 p-4 rounded-lg mb-4'>
+            <div key={item.id} className='border-b-0 border-gray-300 p-4 rounded-lg mb-1'>
               <div 
                 onClick={() => toggleItem(item.id)}
-                className='cursor-pointer font-semibold text-2xl py-6 flex justify-between items-center hover:text-cyan-800 transition duration-300 '
+                className='cursor-pointer font-semibold text-lg py-1 lg:py-3 flex justify-between items-center hover:text-cyan-800 transition duration-300 '
               >
                 {item.name}
-                <div className='rotate-45 ' >
+                <div className='rotate-45 hover:rotate-90 ' >
                   <RxCross1 />
                 </div>
               </div>
               {activeId === item.id && (
-                <p className='mt-2 text-gray-100 leading-relaxed text-lg'>{item.level}</p>
+                <p className='mt-1 text-gray-100 leading-relaxed text-md'>{item.level}</p>
               )}
             </div>
           ))}
         </div>
 
-        <div>
-          <img src={img} alt="Skills" className='w-[620px] h-[1100px] rounded-lg shadow-lg' />
+        <div className='hidden lg:block '>
+          <img src={img} alt="Skills" className='h-[700px] pl-20 w-lg rounded-lg shadow-lg  ' />
         </div>
       </div>
     </div>

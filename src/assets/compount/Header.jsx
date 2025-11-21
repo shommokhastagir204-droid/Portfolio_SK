@@ -6,7 +6,7 @@ function Header() {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <div className='fixed top-0 left-0 w-full h-[60px] z-10 bg-gradient-to-bl from-rose-900 to-blue-950'>
+    <div className=' top-0 left-0 w-full h-[60px] z-10 bg-gradient-to-bl from-rose-900 to-blue-950'>
       <div className='flex justify-between items-center px-4 md:px-[40px] h-full text-white text-xl'>
 
         {/* Logo */}

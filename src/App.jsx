@@ -6,7 +6,7 @@ import Skills from './assets/compount/Skills.jsx'
 
 const App = () => {
   return (
-    <div className=' text-gray-300'>
+    <div className=' text-gray-300 overflow-x-hidden'>
       <Header />
       <Main />
       <About />

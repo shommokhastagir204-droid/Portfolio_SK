@@ -12,12 +12,12 @@ import { FaTwitter } from "react-icons/fa";
 const Main = () => {
     return (
         <div>
-            <div className='w-full md:h-[600px] bg-gradient-to-br from-slate-700 to-gray-900 grind grid-cols-1 md:bg-gradient-to-br md:from-gray-800 md:to-white '>
+            <div className='w-100% md:h-[600px] bg-gradient-to-br from-slate-700 to-gray-900  md:bg-gradient-to-br md:from-gray-800 md:to-white '>
                 <div className='flex justify-center-safe md:mb-10'>
-                    <h1 className='text-4xl font-bold text-center mt-25 bg-gradient-to-r from-cyan-300 to-pink-600 bg-clip-text text-transparent '>Welcome to My Portfolio </h1>
+                    <h1 className='text-2xl md:text-3xl font-bold text-center mt-10 bg-gradient-to-r from-cyan-300 to-pink-600 bg-clip-text text-transparent '>Welcome to My Portfolio </h1>
                 </div>
                 <div className=''>
-                    <div className='grid grid-cols-1 md:grid-cols-2 mx-[6px] md:mx-[50px] h-auto md:w-[1400px] md:h-[500px] md:bg-gradient-to-br from-cyan-900 to-gray-950 md:rounded-4xl '>
+                    <div className='grid grid-cols-1 md:grid-cols-2 mx-[6px] md:mx-[50px] h-auto md:w-auto md:h-[500px] md:bg-gradient-to-br from-cyan-900 to-gray-950 md:rounded-4xl '>
                         <div className='flex flex-col justify-center'>
                             <img
                                 src={Img}
@@ -26,7 +26,7 @@ const Main = () => {
                             />
                         </div>
                         <div className=''>
-                            <h1 className='text-[15px]  text-center mx-1 mt-10 md:mt-20 md:pr-15   md:text-lg h-auto w-auto md:w-[740px] md:h-[220px] '>
+                            <h1 className='text-[13px]  text-center mx-1 mt-10 md:mt-20 md:pr-45  md:text-[16px] h-auto w-auto md:w-[720px] md:h-[220px] '>
                                 Hi, I'm <b className='text-[18px]'>Shommo Khastagir</b>.
                                 I’m currently studying <b className='text-[16px]'>Artificial Intelligence and Data Science</b> at <a href="https://green.edu.bd/" className='text-cyan-600 underline'>Green University of Bangladesh</a>, where I strive to explore the cutting-edge potential of modern technologies. Alongside my academic journey, I actively pursue <b className='text-[16px]'>web development</b> projects to sharpen my technical skills and bring ideas to life.<br></br>
                                 At my university, I serve as the Head of the <b className='text-[16px]'>Programming and Technical Society—leading initiatives, mentoring fellow students</b>, and driving innovation through collaboration and hands-on learning.
@@ -34,7 +34,7 @@ const Main = () => {
 
                             </h1>
                             <div>
-                                <div className='flex justify-center gap-[20px] items-center my-8  md:mt-8'>
+                                <div className='flex justify-center gap-[10px] md:gap-[20px] items-center my-8  md:mt-8 text-[10px] md:text-[18px] '>
                                     <Button
                                         label="See My work"
                                         onClick={() => alert("Navigating to your projects!")}
@@ -52,7 +52,7 @@ const Main = () => {
                                     />
                                 </div>
                                 <div>
-                                    <div className='flex justify-center gap-[45px] items-center my-10 text-[20px] md:text-[30px] text-white'>
+                                    <div className='flex justify-center gap-[45px] items-center my-10 text-[18px] md:text-[30px] text-white'>
                                         <a href="https://www.facebook.com/shommo.khastagir" target="_blank" rel="noopener noreferrer">
                                             <CiFacebook className=' hover:text-blue-600' />
                                         </a>

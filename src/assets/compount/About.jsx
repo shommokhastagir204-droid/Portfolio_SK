@@ -27,7 +27,7 @@ const about = [
     { 
         id: 2, 
         Header: 'Graphic Designer 🎨✨', 
-        explain: 'I am a passionate graphic designer with experience in academic and freelance projects. I’ve created designs for my university and worked with clients independently. My focus is on clean, creative visuals that communicate ideas clearly. Design isn’t just what I do—it’s who I am. 🖌️ Want me to tweak the style for a portfolio section or LinkedIn bio? Just say the word! I love experimenting with color and layout for unique results.' 
+    explain: 'I am a passionate graphic designer with experience in academic and freelance projects. I"xedqw3e  ve created designs for my university and worked with clients independently. My focus is on clean, creative visuals that communicate ideas clearly. Design isn’t just what I do—it’s who I am. 🖌️ Want me to tweak the style for a portfolio section or LinkedIn bio? Just say the word! I love experimenting with color and layout for unique results.' 
     },
     { 
         id: 3, 
@@ -54,8 +54,8 @@ const about = [
 
 const About = () => {
     return (
-        <div className=' bg-gradient-to-br from-cyan-900 to-green-200 p-'>
-            <div className='grid grid-cols-6 gap-4 px-[15px] bg-black py-[10px] md:mt-[180px] md:bg-gradient-to-t md:from-black md:to-gray-200'>
+        <div className=' bg-gradient-to-br from-cyan-900 to-green-200 '>
+            <div className='grid grid-cols-6 md:gap-4 px-[15px] bg-black py-[10px] md:mt-[180px] md:bg-gradient-to-t md:from-black md:to-gray-200'>
                 {items.map((item) => (
                     <div key={item.id} className=''>
                         <a href={item.link} target='_blank' rel='noopener noreferrer'>
@@ -69,12 +69,12 @@ const About = () => {
                     </div>
                 ))}
             </div>
-            <div className='px-10'>
-                <h1 className='text-center text-[30px] md:text-[50px] font-bold pt-10 mb-5'>
+            <div className='px-1 md:px-10'>
+                <h1 className='text-center text-[26px] md:text-[35px] font-bold pt-8 mb-2 md:mb-10'>
                     Personal Information
                 </h1>
                 <div>
-                    <h1 className='text-center text-[20px] md:text-[30px] font-bold mb-5'>
+                    <h1 className='text-center text-[18px] md:text-[25px] font-bold mb-5'>
                         I am a <span className='text-cyan-500'>Web Developer</span> and <span className='text-cyan-500'>AI Enthusiast</span> with a passion for creating innovative solutions.
                     </h1>
                     <p className='text-center text-[16px] md:text-[22px] mb-10'>
@@ -85,9 +85,9 @@ const About = () => {
             </div>
             <div className='grid grid-cols-1 md:grid-cols-3 px-4 md:px-20 py-10 '>
                 {about.map((item) => (
-                    <div key={item.id} className='bg-gradient-to-br from-gray-800 to-gray-900 text-white p-6 mb-6 flex flex-col justify-start items-center rounded-lg mx-4 md:h-[800px]'>
-                        <h2 className='text-[20px] md:text-[34px] font-bold my-5 md:my-10'>{item.Header}</h2>
-                        <p className='text-[16px] md:text-[22px]'>{item.explain}</p>
+                    <div key={item.id} className='bg-gradient-to-br from-gray-800 to-gray-900 text-white p-6 mb-6 flex flex-col justify-start items-center rounded-lg mx-4 md:h-auto'>
+                        <h2 className='text-[18px] md:text-[25px] font-bold my-5 md:my-10'>{item.Header}</h2>
+                        <p className='text-[15px] md:text-[15px]'>{item.explain}</p>
                         <Button
                             className=' mt-4 px-6 py-2 bg-gradient-to-br from-emerald-300 to-cyan-900 text-white rounded hover:bg-cyan-600 transition duration-300 '
                             label={<span className='flex justify-center items-center gap-2'>Learn More <HiArrowSmallRight /></span>}
